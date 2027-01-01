@@ -1,0 +1,31 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css");
+
+/* 글꼴: 한글 Pretendard 우선 */
+:root {
+  --md-text-font: "Pretendard", "Inter";
+}
+
+/* 라이트 모드 색상 */
+:root, [data-md-color-scheme="default"] {
+  --md-primary-fg-color: #4f46e5;
+  --md-primary-fg-color--light: #818cf8;
+  --md-primary-fg-color--dark: #3730a3;
+  --md-accent-fg-color: #0891b2;
+}
+
+/* 다크 모드 색상 */
+[data-md-color-scheme="slate"] {
+  --md-hue: 230;
+  --md-primary-fg-color: #6366f1;
+  --md-accent-fg-color: #22d3ee;
+  --md-default-bg-color: #0f1117;
+}
+
+/* 본문 폭 넓히기 */
+.md-grid { max-width: 80rem; }
+
+/* 제목·코드블록 다듬기 */
+.md-typeset h1 { font-weight: 700; letter-spacing: -0.02em; }
+.md-typeset h2 { font-weight: 650; border-bottom: 1px solid var(--md-default-fg-color--lightest); padding-bottom: .3em; }
+.md-typeset pre > code { border-radius: 8px; }
+.md-typeset .admonition, .md-typeset details { border-radius: 8px; }
