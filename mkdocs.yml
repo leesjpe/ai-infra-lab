@@ -1,0 +1,15 @@
+site_name: AI Infra Lab
+site_url: https://leesjpe.github.io/ai-infra-lab/
+repo_url: https://github.com/leesjpe/ai-infra-lab
+theme:
+  name: material
+  palette:
+    scheme: slate
+  features:
+    - navigation.tabs
+    - content.code.copy
+markdown_extensions:
+  - admonition
+  - tables
+  - pymdownx.highlight
+  - pymdownx.superfences
